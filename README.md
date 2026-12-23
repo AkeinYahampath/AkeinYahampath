@@ -14,4 +14,11 @@ A drone that measures CO2 levels in the air, built by the Young Engineers Club a
 
 <img src="https://github.com/AkeinYahampath/electronics/blob/main/block-diagram/wiring_v5.png?raw=true" alt="Electrical wiring diagram of the CO2-Monitoring Quadcopter" width="700">
 
+## 🛰️ Steel Plant Activity Monitor
+Can free satellite images show when a blast furnace is switched off? I analysed 1,275 Sentinel-2 images (2019–2026) of a steel plant in Duisburg and detected two known furnace shutdowns.
+
+➡️ [steel-plant-monitor](https://github.com/AkeinYahampath/steel-plant-monitor) · Python, Google Earth Engine
+
+<img src="https://github.com/AkeinYahampath/steel-plant-monitor/blob/main/images/zones.png?raw=true" alt="Hot pixels per furnace area, 2019–2026" width="700">
+
 **Skills:** C · C++ · Python · ESP32 · Onshape · Git
